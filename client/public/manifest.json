@@ -1,7 +1,8 @@
 {
-  "short_name": "GGLab Poker",
-  "name": "GGLab Poker",
-  "icons": [{
+  "short_name": "Zetaplay",
+  "name": "ZetaPlay",
+  "icons": [
+    {
       "src": "favicon.ico",
       "sizes": "48x48",
       "type": "image/x-icon"
